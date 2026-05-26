@@ -1,0 +1,1051 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="bullet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="enemy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="expbullet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="level.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="wave.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="console.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="point.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="firebullet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="slowbullet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="tower.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="tower_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="shop.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="utilities.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="healthbar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="utilities.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="sound.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="homebase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="player_stats.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="game.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="map.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="bullet.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="enemy.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="expbullet.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="level.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="point.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="shop.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="tower.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="tower_manager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="wave.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="console.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="firebullet.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="slowbullet.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="allbullets.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stb_image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="healthbar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="utilities.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="sound.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="homebase.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="player_stats.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="game.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="map.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="data\Sound\8bit_bomb_explosion.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\are you sure.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\army.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\Boss.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\cg1.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\gameover.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\leaderboard.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\menu.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\menuOrGamePlay.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\monster.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\pistol.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\rifle.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\shotgun.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\snd_purchase.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\win.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\movebutton.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+    <Media Include="data\Sound\error.wav">
+      <Filter>Resource Files</Filter>
+    </Media>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="data\Alphabet\A_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\A_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\B_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\B_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\C_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\C_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\D_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\D_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\E_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\E_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\F_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\F_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\G_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\G_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\H_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\H_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\I_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\I_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\J_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\J_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\K_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\K_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\L_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\L_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\M_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\M_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\N_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\N_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\O_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\O_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\P_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\P_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\Q_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\Q_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\R_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\R_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\S_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\S_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\T_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\T_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\U_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\U_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\V_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\V_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\W_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\W_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\X_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\X_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\Y_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\Y_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\Z_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet\Z_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Base\aqua_base.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Base\fire_base.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Base\leaf_base.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\delete_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\delete_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\exit_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\exit_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\home_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\home_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\i_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\i_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\leaderboard_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\leaderboard_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\load_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\load_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\play_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\play_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\rename_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\rename_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\setting_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\setting_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\tick_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\tick_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\wrong_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\wrong_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Bat\bat_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Bat\bat_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Chicken\chicken_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Chicken\chicken_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Dog\dog_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Dog\dog_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Ghost\ghost_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Ghost\ghost_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Ghost\ghost_3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Ghost\ghost_4.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Monster red eyes\monster_red_eye_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Monster red eyes\monster_red_eye_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Snake\snake_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Aqua\Snake\snake_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Assasin\assasin_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Assasin\assasin_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Death\death_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Death\death_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Demon\demon_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Demon\demon_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Knight\knight_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Knight\knight_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Mage\mage_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Mage\mage_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Witch\witch_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Witch\witch_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Fire\Witch\witch_3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Chopper\Chopper_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Chopper\Chopper_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Chopper\Chopper_3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Franky\Franky_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Franky\Franky_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Luffy\luffy_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Luffy\luffy_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Luffy\luffy_3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Sanji\sanji_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Sanji\sanji_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Usopp\usopp_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Usopp\usopp_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Zoro\zoro_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Enemy\Leaf\Zoro\zoro_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\arrow_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\arrow_north.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\arrow_north_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\arrow_north_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\arrow_south.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\arrow_south_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\arrow_south_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\arrow_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\tower_arrow_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\tower_arrow_north.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\tower_arrow_north_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\tower_arrow_north_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\tower_arrow_south.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\tower_arrow_south_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\tower_arrow_south_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Basic gun\tower_arrow_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Exp gun\electric_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Exp gun\electric_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Exp gun\zeus_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Exp gun\zeus_north.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Exp gun\zeus_north_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Exp gun\zeus_north_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Exp gun\zeus_south.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Exp gun\zeus_south_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Exp gun\zeus_south_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Exp gun\zeus_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Poison gun\gun.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Poison gun\poison_bullet.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Poison gun\poison_gun_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Poison gun\poison_gun_north.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Poison gun\poison_gun_north_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Poison gun\poison_gun_north_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Poison gun\poison_gun_south.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Poison gun\poison_gun_south_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Poison gun\poison_gun_south_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Poison gun\poison_gun_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\gun_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\gun_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\slow_bullet.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\slow_gun_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\slow_gun_north.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\slow_gun_north_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\slow_gun_north_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\slow_gun_south.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\slow_gun_south_east.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\slow_gun_south_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Gun\Slow gun\slow_gun_west.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Healthbar\0-25.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Healthbar\25-50.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Healthbar\50-75.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Healthbar\75-100.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Map\aqua_map.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Map\fire_map.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Map\leaf_map.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\0_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\0_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\1_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\1_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\2_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\2_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\3_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\3_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\4_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\4_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\5_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\5_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\6_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\6_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\7_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\7_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\8_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\8_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\9_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Number\9_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Punctuation\1cham_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Punctuation\1cham_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Punctuation\2cham_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Punctuation\2cham_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Punctuation\3cham_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Punctuation\3cham_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Theme Map\aqua_ball.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Theme Map\fire_ball.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Theme Map\leaf_ball.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Theme Map\random_ball.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Window\window.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\Not_Sound.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\Sound.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Window\Clear_Char.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\Sound_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\Sound_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\not_sound_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Button\not_sound_2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Background_Menu\Background_Menu.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Stats\stats_bar_fire.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Stats\stats_bar_aqua.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Stats\stats_bar_leaf.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\D-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\D-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\D-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\E-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\E-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\E-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\F-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\F-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\F-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\N-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\N-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\N-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\O-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\O-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\O-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\R-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\R-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\R-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\S-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\S-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\S-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\T-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\T-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\T-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\W-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\W-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_TowerDefense\W-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Window\background_menu.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Window\leaderboard.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\A-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\A-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\A-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\B-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\B-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\B-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\D-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\D-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\D-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\E-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\E-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\E-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\F-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\F-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\F-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\L-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\L-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\L-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\N-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\N-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\N-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\O-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\O-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\O-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\R-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\R-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\R-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\S-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\S-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\S-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\T-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\T-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\T-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\W-1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\W-2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="data\Alphabet_Header\W-3.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="records\place_holder.txt" />
+  </ItemGroup>
+</Project>
